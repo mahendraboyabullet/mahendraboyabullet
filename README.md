@@ -1,8 +1,7 @@
-## COPY THIS ENTIRE PROMPT (Part 1 of 2) >>>
-I want you to transform my GitHub profile README.
+I want you to transform my GitHub profile README.md
 Do NOT ask me any questions. Just execute everything.
 MY DETAILS:
-- Name: [mahendra boya bullet]
+- Name: [MAHENDRA BOYA BULLET]
 - Role: [Cybersecurity student]
 - Experience: fresher
 - Tech Stack:[Python, Cyber security analyst trainee]
@@ -26,7 +25,6 @@ SECTION B: ABOUT ME
  (YouTube, Medium, Instagram)
 - Add 3-4 fun bullet points about me
 - Use relevant emojis
-## PROMPT CONTINUED (Part 2 of 2) >>>
 SECTION C: TECH STACK
 - Add shields.io badges for ALL my technologies
 - Use colored badges with logos
@@ -58,4 +56,3 @@ RULES:
 - Use my actual GitHub username in all URLs.
 - Make sure all badge URLs are correct.
 - Make it modern, clean, and professional.
-## <<< END OF PROMPT
